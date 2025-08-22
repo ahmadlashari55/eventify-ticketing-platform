@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Your Ticket — Eventify</title>
+  
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <link rel="stylesheet" href="assets/style.css"/>
+  <script defer src="assets/app.js"></script>
+
+</head>
+<body data-page="ticket">
+<header class="site-header">
+  <a class="logo" href="index.html">🎭 Eventify</a>
+  <nav class="nav"><a href="index.html">Home</a><a href="profile.html">My Account</a></nav>
+  <div class="tools"><button id="themeToggle" class="btn">🌓</button></div>
+</header>
+
+<main class="container">
+  <section id="ticket" class="ticket card"></section>
+  <div class="actions mt"><button id="printTicket" class="btn primary">Print / Download</button></div>
+</main>
+
+<footer class="site-footer"><p>© <span id="year"></span> Eventify</p></footer>
+<div id="toast" class="toast"></div>
+</body>
+</html>

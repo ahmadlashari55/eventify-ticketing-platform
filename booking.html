@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Book Tickets — Eventify</title>
+  
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <link rel="stylesheet" href="assets/style.css"/>
+  <script defer src="assets/app.js"></script>
+
+</head>
+<body data-page="booking">
+<header class="site-header">
+  <a class="logo" href="index.html">🎭 Eventify</a>
+  <nav class="nav"><a href="index.html">Home</a><a href="events.html">Explore</a></nav>
+  <div class="tools"><button id="themeToggle" class="btn">🌓</button><a class="btn" href="cart.html">🧾 <span id="cartCount">0</span></a></div>
+</header>
+
+<main class="container">
+  <section class="card">
+    <h1>Book Tickets</h1>
+    <div id="bk_event" class="muted"></div>
+    <div class="grid-3 mt">
+      <label>Category<select id="bk_cat" class="input"></select></label>
+      <label>Quantity<input id="bk_qty" type="number" class="input" min="1" max="10" value="1"></label>
+      <label>Date<input id="bk_date" type="date" class="input"></label>
+    </div>
+    <div class="mt">
+      <h3>Choose Seats</h3>
+      <div id="seatGrid" class="seats"></div>
+    </div>
+    <div class="actions mt">
+      <button id="addToCart" class="btn primary">Add to Cart</button>
+      <button id="buyNow" class="btn">Buy Now</button>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer"><p>© <span id="year"></span> Eventify</p></footer>
+<div id="toast" class="toast"></div>
+</body>
+</html>

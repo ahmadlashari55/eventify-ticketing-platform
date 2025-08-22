@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Login — Eventify</title>
+  
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <link rel="stylesheet" href="assets/style.css"/>
+  <script defer src="assets/app.js"></script>
+
+</head>
+<body data-page="login">
+<header class="site-header"><a class="logo" href="index.html">🎭 Eventify</a><nav class="nav"><a href="index.html">Home</a></nav></header>
+<main class="container">
+  <section class="card auth">
+    <h1>Login</h1>
+    <form id="loginForm" class="grid-1">
+      <label>Email<input id="li_email" type="email" class="input" required></label>
+      <label>Password<input id="li_pass" type="password" class="input" required></label>
+      <label>Role<select id="li_role" class="input"><option value="user">User</option><option value="organizer">Organizer</option></select></label>
+      <div class="actions mt"><button class="btn primary" type="submit">Login</button><a class="btn" href="signup.html">Create account</a></div>
+    </form>
+  </section>
+</main>
+<footer class="site-footer"><p>© <span id="year"></span> Eventify</p></footer>
+</body>
+</html>

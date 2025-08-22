@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Eventify — Local Events & Tickets</title>
+  
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <link rel="stylesheet" href="assets/style.css"/>
+  <script defer src="assets/app.js"></script>
+
+</head>
+<body data-page="home">
+<header class="site-header">
+  <a class="logo" href="index.html">🎭 Eventify</a>
+  <nav class="nav">
+    <a class="active" href="index.html">Home</a>
+    <a href="events.html">Explore</a>
+    <a href="organizer.html">Organizer</a>
+    <a href="profile.html">My Account</a>
+    <a href="help.html">Help</a>
+  </nav>
+  <div class="tools">
+    <button id="langToggle" class="btn">EN/اردو</button>
+    <button id="themeToggle" class="btn">🌓</button>
+    <a class="btn" href="cart.html">🧾 <span id="cartCount">0</span></a>
+    <a class="btn" href="login.html">Login</a>
+  </div>
+</header>
+
+<main class="container">
+  <section class="hero card">
+    <h1 data-i18n="headline">Discover concerts, theatre, workshops & expos near you</h1>
+    <p class="lead" data-i18n="subhead">Book e‑tickets with seat selection. Follow artists. Never miss out.</p>
+    <form id="quickSearch" class="search-form">
+      <input id="qs_city" class="input" placeholder="City (e.g., Lahore)" />
+      <input id="qs_q" class="input" placeholder="Search events or artists" />
+      <input id="qs_date" class="input" type="date" />
+      <button class="btn primary" type="submit" data-i18n="search">Search</button>
+    </form>
+  </section>
+
+  <section class="mt">
+    <div class="section-head">
+      <h2>Featured</h2>
+      <a class="link" href="events.html#featured">See all</a>
+    </div>
+    <div id="featuredGrid" class="cards"></div>
+  </section>
+
+  <section class="mt">
+    <div class="section-head">
+      <h2>Trending</h2>
+      <a class="link" href="events.html#trending">See all</a>
+    </div>
+    <div id="trendingGrid" class="cards"></div>
+  </section>
+
+  <section class="mt card">
+    <h2>Newsletter</h2>
+    <form id="newsForm" class="grid-3">
+      <input id="newsEmail" class="input" type="email" placeholder="Your email">
+      <select id="newsCity" class="input"><option>Lahore</option><option>Karachi</option><option>Islamabad</option></select>
+      <button class="btn primary" type="submit">Subscribe</button>
+    </form>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="links">
+    <a href="about.html">About</a> · <a href="help.html">FAQ</a> · <a href="policy.html">Terms & Privacy</a> · <a href="contact.html">Contact</a>
+  </div>
+  <p>© <span id="year"></span> Eventify</p>
+</footer>
+<div id="toast" class="toast" aria-live="polite"></div>
+</body>
+</html>

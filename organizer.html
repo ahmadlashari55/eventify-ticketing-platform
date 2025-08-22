@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Organizer Dashboard — Eventify</title>
+  
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <link rel="stylesheet" href="assets/style.css"/>
+  <script defer src="assets/app.js"></script>
+
+</head>
+<body data-page="organizer">
+<header class="site-header">
+  <a class="logo" href="index.html">🎭 Eventify</a>
+  <nav class="nav"><a href="index.html">Home</a><a href="events.html">Explore</a><a class="active" href="organizer.html">Organizer</a><a href="profile.html">My Account</a></nav>
+  <div class="tools"><button id="themeToggle" class="btn">🌓</button></div>
+</header>
+
+<main class="container">
+  <section class="card">
+    <h1>Organizer Dashboard</h1>
+    <div class="grid-3">
+      <div class="metric card-lite"><div class="muted">Total Events</div><div id="m_events" class="metric-val">0</div></div>
+      <div class="metric card-lite"><div class="muted">Tickets Sold</div><div id="m_tickets" class="metric-val">0</div></div>
+      <div class="metric card-lite"><div class="muted">Revenue (PKR)</div><div id="m_revenue" class="metric-val">0</div></div>
+    </div>
+  </section>
+
+  <section class="mt grid-2">
+    <form id="evForm" class="card">
+      <h2>Add / Edit Event</h2>
+      <input type="hidden" id="ev_id">
+      <div class="grid-2">
+        <label>Title<input id="ev_title" class="input" required></label>
+        <label>Artist/Organizer<input id="ev_artist" class="input"></label>
+      </div>
+      <div class="grid-3">
+        <label>City<select id="ev_city" class="input"><option>Lahore</option><option>Karachi</option><option>Islamabad</option></select></label>
+        <label>Category<select id="ev_cat" class="input"><option>Music</option><option>Theatre</option><option>Workshop</option><option>Expo</option><option>Sports</option></select></label>
+        <label>Date<input id="ev_date" type="date" class="input"></label>
+      </div>
+      <div class="grid-3">
+        <label>Base Price (PKR)<input id="ev_price" type="number" class="input" value="1000"></label>
+        <label>Total Seats<input id="ev_seats" type="number" class="input" value="80"></label>
+        <label><input id="ev_featured" type="checkbox"> Featured</label>
+      </div>
+      <label>Description<textarea id="ev_desc" class="input" rows="4"></textarea></label>
+      <div class="grid-3">
+        <label>VIP Price<input id="ev_vip" type="number" class="input" value="3000"></label>
+        <label>Standard Price<input id="ev_std" type="number" class="input" value="1500"></label>
+        <label>Student Price<input id="ev_student" type="number" class="input" value="800"></label>
+      </div>
+      <div class="actions mt">
+        <button class="btn primary" type="submit">Save</button>
+        <button id="ev_reset" class="btn" type="reset">Reset</button>
+      </div>
+    </form>
+
+    <section class="card">
+      <h2>Your Events</h2>
+      <div id="evList"></div>
+    </section>
+  </section>
+
+  <section class="mt card">
+    <h2>Sales (demo chart)</h2>
+    <canvas id="salesChart" width="900" height="280"></canvas>
+  </section>
+</main>
+
+<footer class="site-footer"><p>© <span id="year"></span> Eventify</p></footer>
+<div id="toast" class="toast"></div>
+</body>
+</html>

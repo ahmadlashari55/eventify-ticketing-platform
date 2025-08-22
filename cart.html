@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Your Cart — Eventify</title>
+  
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <link rel="stylesheet" href="assets/style.css"/>
+  <script defer src="assets/app.js"></script>
+
+</head>
+<body data-page="cart">
+<header class="site-header">
+  <a class="logo" href="index.html">🎭 Eventify</a>
+  <nav class="nav"><a href="index.html">Home</a><a href="events.html">Explore</a></nav>
+  <div class="tools"><button id="themeToggle" class="btn">🌓</button></div>
+</header>
+
+<main class="container">
+  <section class="card">
+    <h1>Cart</h1>
+    <div id="cartItems"></div>
+    <div class="actions mt"><button id="checkout" class="btn primary">Checkout</button><button id="clearCart" class="btn">Clear</button></div>
+  </section>
+</main>
+
+<footer class="site-footer"><p>© <span id="year"></span> Eventify</p></footer>
+<div id="toast" class="toast"></div>
+</body>
+</html>

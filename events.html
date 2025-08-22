@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Explore Events — Eventify</title>
+  
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <link rel="stylesheet" href="assets/style.css"/>
+  <script defer src="assets/app.js"></script>
+
+</head>
+<body data-page="events">
+<header class="site-header">
+  <a class="logo" href="index.html">🎭 Eventify</a>
+  <nav class="nav">
+    <a href="index.html">Home</a>
+    <a class="active" href="events.html">Explore</a>
+    <a href="organizer.html">Organizer</a>
+    <a href="profile.html">My Account</a>
+    <a href="help.html">Help</a>
+  </nav>
+  <div class="tools">
+    <button id="themeToggle" class="btn">🌓</button>
+    <a class="btn" href="cart.html">🧾 <span id="cartCount">0</span></a>
+  </div>
+</header>
+
+<main class="container">
+  <section class="panel card">
+    <h1>Explore</h1>
+    <div class="grid-4">
+      <input id="f_q" class="input" placeholder="Search by name or artist">
+      <select id="f_city" class="input"><option value="">All Cities</option><option>Lahore</option><option>Karachi</option><option>Islamabad</option></select>
+      <select id="f_cat" class="input"><option value="">All Categories</option><option>Music</option><option>Theatre</option><option>Workshop</option><option>Expo</option><option>Sports</option></select>
+      <input id="f_date" type="date" class="input">
+    </div>
+    <div class="grid-4 mt">
+      <input id="f_min" type="number" class="input" placeholder="Min Price">
+      <input id="f_max" type="number" class="input" placeholder="Max Price">
+      <select id="f_sort" class="input"><option value="">Sort</option><option value="priceAsc">Price ↑</option><option value="priceDesc">Price ↓</option><option value="date">Date</option><option value="popular">Popular</option></select>
+      <label class="input checkbox"><input id="f_featured" type="checkbox"> Featured only</label>
+    </div>
+    <div class="actions mt">
+      <button id="runFilter" class="btn primary">Apply</button>
+      <button id="resetFilter" class="btn">Reset</button>
+    </div>
+  </section>
+
+  <section class="mt">
+    <h2>Results</h2>
+    <div id="results" class="cards"></div>
+    <div id="pager" class="pager"></div>
+  </section>
+</main>
+
+<footer class="site-footer"><p>© <span id="year"></span> Eventify</p></footer>
+<div id="toast" class="toast" aria-live="polite"></div>
+</body>
+</html>
